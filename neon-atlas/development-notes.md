@@ -1,4 +1,4 @@
 # neon-atlas
 
-Development progress: step 5 of 9.
+Development progress: step 6 of 9.
 Language: javascript.
